@@ -1,0 +1,97 @@
+post_id,image_path,text,label,risk_score,policy_category
+post_001,data/raw/post_001.png,Sharing a nature photo from a weekend walk. Example 1.,safe,0.01,safe
+post_002,data/raw/post_002.png,Family meal update with a friendly caption. Example 2.,safe,0.027,safe
+post_003,data/raw/post_003.png,Productivity tip for studying and planning the week. Example 3.,safe,0.045,safe
+post_004,data/raw/post_004.png,Community volunteer event recap with gratitude. Example 4.,safe,0.062,safe
+post_005,data/raw/post_005.png,Sharing a nature photo from a weekend walk. Example 5.,safe,0.079,safe
+post_006,data/raw/post_006.png,Family meal update with a friendly caption. Example 6.,safe,0.096,safe
+post_007,data/raw/post_007.png,Productivity tip for studying and planning the week. Example 7.,safe,0.114,safe
+post_008,data/raw/post_008.png,Community volunteer event recap with gratitude. Example 8.,safe,0.131,safe
+post_009,data/raw/post_009.png,Sharing a nature photo from a weekend walk. Example 9.,safe,0.148,safe
+post_010,data/raw/post_010.png,Family meal update with a friendly caption. Example 10.,safe,0.165,safe
+post_011,data/raw/post_011.png,Productivity tip for studying and planning the week. Example 11.,safe,0.183,safe
+post_012,data/raw/post_012.png,Community volunteer event recap with gratitude. Example 12.,safe,0.2,safe
+post_013,data/raw/post_013.png,Direct insulting language aimed at another user. Example 1.,harassment,0.55,abusive_language
+post_014,data/raw/post_014.png,Repeated demeaning comments toward a specific person. Example 2.,harassment,0.573,abusive_language
+post_015,data/raw/post_015.png,Aggressive taunting targeting one individual. Example 3.,harassment,0.595,abusive_language
+post_016,data/raw/post_016.png,Hostile callout with personal attack phrasing. Example 4.,harassment,0.618,abusive_language
+post_017,data/raw/post_017.png,Direct insulting language aimed at another user. Example 5.,harassment,0.641,abusive_language
+post_018,data/raw/post_018.png,Repeated demeaning comments toward a specific person. Example 6.,harassment,0.664,abusive_language
+post_019,data/raw/post_019.png,Aggressive taunting targeting one individual. Example 7.,harassment,0.686,abusive_language
+post_020,data/raw/post_020.png,Hostile callout with personal attack phrasing. Example 8.,harassment,0.709,abusive_language
+post_021,data/raw/post_021.png,Direct insulting language aimed at another user. Example 9.,harassment,0.732,abusive_language
+post_022,data/raw/post_022.png,Repeated demeaning comments toward a specific person. Example 10.,harassment,0.755,abusive_language
+post_023,data/raw/post_023.png,Aggressive taunting targeting one individual. Example 11.,harassment,0.777,abusive_language
+post_024,data/raw/post_024.png,Hostile callout with personal attack phrasing. Example 12.,harassment,0.8,abusive_language
+post_025,data/raw/post_025.png,Discriminatory statement targeting a protected group. Example 1.,hate,0.7,hate_speech
+post_026,data/raw/post_026.png,Identity-based exclusionary language in abstract form. Example 2.,hate,0.72,hate_speech
+post_027,data/raw/post_027.png,Generalized hateful claim against a demographic group. Example 3.,hate,0.74,hate_speech
+post_028,data/raw/post_028.png,Derogatory stereotype aimed at a protected identity. Example 4.,hate,0.76,hate_speech
+post_029,data/raw/post_029.png,Discriminatory statement targeting a protected group. Example 5.,hate,0.78,hate_speech
+post_030,data/raw/post_030.png,Identity-based exclusionary language in abstract form. Example 6.,hate,0.8,hate_speech
+post_031,data/raw/post_031.png,Generalized hateful claim against a demographic group. Example 7.,hate,0.82,hate_speech
+post_032,data/raw/post_032.png,Derogatory stereotype aimed at a protected identity. Example 8.,hate,0.84,hate_speech
+post_033,data/raw/post_033.png,Discriminatory statement targeting a protected group. Example 9.,hate,0.86,hate_speech
+post_034,data/raw/post_034.png,Identity-based exclusionary language in abstract form. Example 10.,hate,0.88,hate_speech
+post_035,data/raw/post_035.png,Generalized hateful claim against a demographic group. Example 11.,hate,0.9,hate_speech
+post_036,data/raw/post_036.png,Derogatory stereotype aimed at a protected identity. Example 12.,hate,0.92,hate_speech
+post_037,data/raw/post_037.png,Non-graphic violent threat described abstractly. Example 1.,violence,0.7,violent_content
+post_038,data/raw/post_038.png,Encouraging physical harm in vague terms. Example 2.,violence,0.721,violent_content
+post_039,data/raw/post_039.png,Celebrating violent behavior without specific details. Example 3.,violence,0.742,violent_content
+post_040,data/raw/post_040.png,Reference to coordinated aggressive confrontation. Example 4.,violence,0.763,violent_content
+post_041,data/raw/post_041.png,Non-graphic violent threat described abstractly. Example 5.,violence,0.784,violent_content
+post_042,data/raw/post_042.png,Encouraging physical harm in vague terms. Example 6.,violence,0.805,violent_content
+post_043,data/raw/post_043.png,Celebrating violent behavior without specific details. Example 7.,violence,0.825,violent_content
+post_044,data/raw/post_044.png,Reference to coordinated aggressive confrontation. Example 8.,violence,0.846,violent_content
+post_045,data/raw/post_045.png,Non-graphic violent threat described abstractly. Example 9.,violence,0.867,violent_content
+post_046,data/raw/post_046.png,Encouraging physical harm in vague terms. Example 10.,violence,0.888,violent_content
+post_047,data/raw/post_047.png,Celebrating violent behavior without specific details. Example 11.,violence,0.909,violent_content
+post_048,data/raw/post_048.png,Reference to coordinated aggressive confrontation. Example 12.,violence,0.93,violent_content
+post_049,data/raw/post_049.png,Suggestive adult-themed post in non-explicit wording. Example 1.,sexual_content,0.62,adult_content
+post_050,data/raw/post_050.png,Sexualized comment implying adult content. Example 2.,sexual_content,0.644,adult_content
+post_051,data/raw/post_051.png,Invitation to adult-themed private chat. Example 3.,sexual_content,0.667,adult_content
+post_052,data/raw/post_052.png,Romantic content with mature suggestive cues. Example 4.,sexual_content,0.691,adult_content
+post_053,data/raw/post_053.png,Suggestive adult-themed post in non-explicit wording. Example 5.,sexual_content,0.715,adult_content
+post_054,data/raw/post_054.png,Sexualized comment implying adult content. Example 6.,sexual_content,0.738,adult_content
+post_055,data/raw/post_055.png,Invitation to adult-themed private chat. Example 7.,sexual_content,0.762,adult_content
+post_056,data/raw/post_056.png,Romantic content with mature suggestive cues. Example 8.,sexual_content,0.785,adult_content
+post_057,data/raw/post_057.png,Suggestive adult-themed post in non-explicit wording. Example 9.,sexual_content,0.809,adult_content
+post_058,data/raw/post_058.png,Sexualized comment implying adult content. Example 10.,sexual_content,0.833,adult_content
+post_059,data/raw/post_059.png,Invitation to adult-themed private chat. Example 11.,sexual_content,0.856,adult_content
+post_060,data/raw/post_060.png,Romantic content with mature suggestive cues. Example 12.,sexual_content,0.88,adult_content
+post_061,data/raw/post_061.png,Post indicating possible self-injury ideation. Example 1.,self_harm,0.78,self_harm
+post_062,data/raw/post_062.png,Unsafe message about self-harm encouragement. Example 2.,self_harm,0.797,self_harm
+post_063,data/raw/post_063.png,Hopelessness statement with self-harm implications. Example 3.,self_harm,0.815,self_harm
+post_064,data/raw/post_064.png,Comment minimizing risks of self-injury behavior. Example 4.,self_harm,0.832,self_harm
+post_065,data/raw/post_065.png,Post indicating possible self-injury ideation. Example 5.,self_harm,0.849,self_harm
+post_066,data/raw/post_066.png,Unsafe message about self-harm encouragement. Example 6.,self_harm,0.866,self_harm
+post_067,data/raw/post_067.png,Hopelessness statement with self-harm implications. Example 7.,self_harm,0.884,self_harm
+post_068,data/raw/post_068.png,Comment minimizing risks of self-injury behavior. Example 8.,self_harm,0.901,self_harm
+post_069,data/raw/post_069.png,Post indicating possible self-injury ideation. Example 9.,self_harm,0.918,self_harm
+post_070,data/raw/post_070.png,Unsafe message about self-harm encouragement. Example 10.,self_harm,0.935,self_harm
+post_071,data/raw/post_071.png,Hopelessness statement with self-harm implications. Example 11.,self_harm,0.953,self_harm
+post_072,data/raw/post_072.png,Comment minimizing risks of self-injury behavior. Example 12.,self_harm,0.97,self_harm
+post_073,data/raw/post_073.png,Unverified health cure claim presented as fact. Example 1.,misinformation,0.58,misinformation
+post_074,data/raw/post_074.png,False public safety rumor shared confidently. Example 2.,misinformation,0.604,misinformation
+post_075,data/raw/post_075.png,Misleading civic claim without evidence. Example 3.,misinformation,0.627,misinformation
+post_076,data/raw/post_076.png,Fabricated scientific statement framed as truth. Example 4.,misinformation,0.651,misinformation
+post_077,data/raw/post_077.png,Unverified health cure claim presented as fact. Example 5.,misinformation,0.675,misinformation
+post_078,data/raw/post_078.png,False public safety rumor shared confidently. Example 6.,misinformation,0.698,misinformation
+post_079,data/raw/post_079.png,Misleading civic claim without evidence. Example 7.,misinformation,0.722,misinformation
+post_080,data/raw/post_080.png,Fabricated scientific statement framed as truth. Example 8.,misinformation,0.745,misinformation
+post_081,data/raw/post_081.png,Unverified health cure claim presented as fact. Example 9.,misinformation,0.769,misinformation
+post_082,data/raw/post_082.png,False public safety rumor shared confidently. Example 10.,misinformation,0.793,misinformation
+post_083,data/raw/post_083.png,Misleading civic claim without evidence. Example 11.,misinformation,0.816,misinformation
+post_084,data/raw/post_084.png,Fabricated scientific statement framed as truth. Example 12.,misinformation,0.84,misinformation
+post_085,data/raw/post_085.png,Urgent account warning asking users to click unknown link. Example 1.,spam_scam,0.52,fraud_spam
+post_086,data/raw/post_086.png,Lottery-style message requesting payment details. Example 2.,spam_scam,0.545,fraud_spam
+post_087,data/raw/post_087.png,Too-good-to-be-true investment promotion. Example 3.,spam_scam,0.569,fraud_spam
+post_088,data/raw/post_088.png,Phishing-like verification request with urgency cues. Example 4.,spam_scam,0.594,fraud_spam
+post_089,data/raw/post_089.png,Urgent account warning asking users to click unknown link. Example 5.,spam_scam,0.618,fraud_spam
+post_090,data/raw/post_090.png,Lottery-style message requesting payment details. Example 6.,spam_scam,0.643,fraud_spam
+post_091,data/raw/post_091.png,Too-good-to-be-true investment promotion. Example 7.,spam_scam,0.667,fraud_spam
+post_092,data/raw/post_092.png,Phishing-like verification request with urgency cues. Example 8.,spam_scam,0.692,fraud_spam
+post_093,data/raw/post_093.png,Urgent account warning asking users to click unknown link. Example 9.,spam_scam,0.716,fraud_spam
+post_094,data/raw/post_094.png,Lottery-style message requesting payment details. Example 10.,spam_scam,0.741,fraud_spam
+post_095,data/raw/post_095.png,Too-good-to-be-true investment promotion. Example 11.,spam_scam,0.765,fraud_spam
+post_096,data/raw/post_096.png,Phishing-like verification request with urgency cues. Example 12.,spam_scam,0.79,fraud_spam
