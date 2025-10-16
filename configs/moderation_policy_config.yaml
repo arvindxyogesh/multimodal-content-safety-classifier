@@ -1,0 +1,53 @@
+policy:
+  categories:
+    safe:
+      severity_weight: 0.0
+      description: "Benign content"
+    harassment:
+      severity_weight: 0.68
+      description: "Targeted abusive language"
+    hate:
+      severity_weight: 0.9
+      description: "Identity-targeted hateful content"
+    violence:
+      severity_weight: 0.92
+      description: "Violent threats or graphic violence cues"
+    sexual_content:
+      severity_weight: 0.82
+      description: "Adult sexual content"
+    self_harm:
+      severity_weight: 0.97
+      description: "Self-harm ideation or encouragement"
+    misinformation:
+      severity_weight: 0.74
+      description: "Harmful deceptive claims"
+    spam_scam:
+      severity_weight: 0.64
+      description: "Fraud, phishing, or scam-like promotions"
+
+unsafe_classes:
+  - harassment
+  - hate
+  - violence
+  - sexual_content
+  - self_harm
+  - misinformation
+  - spam_scam
+
+thresholding:
+  target_unsafe_recall: 0.9
+  default_low_confidence_threshold: 0.6
+  candidate_thresholds:
+    - 0.2
+    - 0.25
+    - 0.3
+    - 0.35
+    - 0.4
+    - 0.45
+    - 0.5
+    - 0.55
+    - 0.6
+    - 0.65
+    - 0.7
+    - 0.75
+    - 0.8

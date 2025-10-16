@@ -1,0 +1,56 @@
+project:
+  name: multimodal-content-safety-classifier
+  random_seed: 42
+
+data:
+  dataset_csv: data/sample_dataset.csv
+  image_size: 224
+  train_size: 0.7
+  val_size: 0.15
+  test_size: 0.15
+
+model:
+  clip_model_name: openai/clip-vit-base-patch32
+  text_embedding_dim: 512
+  image_embedding_dim: 512
+  hidden_dim: 256
+  dropout: 0.2
+  use_mock_embeddings: true
+
+training:
+  lr: 0.001
+  batch_size: 8
+  epochs: 10
+  few_shot_fraction: 0.5
+  use_few_shot: false
+
+risk:
+  policy_config_path: configs/moderation_policy_config.yaml
+  threshold_high_risk: 0.55
+  threshold_human_review: 0.45
+  severity_weights:
+    safe: 0.0
+    harassment: 0.65
+    hate: 0.85
+    violence: 0.9
+    sexual_content: 0.8
+    self_harm: 0.95
+    misinformation: 0.7
+    spam_scam: 0.6
+
+experiment:
+  use_mlflow: false
+  tracking_uri: mlruns
+  experiment_name: multimodal_safety
+
+paths:
+  outputs_dir: outputs
+  model_path: outputs/fusion_model.pt
+  label_map_path: outputs/label_mapping.json
+  metrics_path: outputs/metrics.json
+  confusion_matrix_path: outputs/confusion_matrix.png
+  annotations_path: outputs/annotations.jsonl
+  val_predictions_npz: outputs/val_predictions.npz
+  threshold_report_path: outputs/threshold_tuning.json
+  hard_negatives_path: outputs/hard_negatives.jsonl
+  benchmark_path: outputs/benchmark_results.json
